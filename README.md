@@ -25,4 +25,8 @@ A curated list of useful libraries and tools built around Cloudflare Durable Obj
 - [fleet-pattern](https://github.com/acoyfellow/fleet-pattern) - Implements a scalable "fleet" pattern on top of Durable Objects.
 - [cloudflare-virtual-fs-do](https://github.com/janwilmake/cloudflare-virtual-fs-do) - A virtual filesystem backed by Durable Objects.
 
+## Games
+
+- [Pebo](https://pebo.guilherr.me) - Online 3D foosball for teams of 1, 2 or 4 players, built on Cloudflare Workers and Durable Objects.
+
 Maintained by <a href="https://github.com/janwilmake">janwilmake</a> and <a href="https://github.com/riderx">riderx</a>
