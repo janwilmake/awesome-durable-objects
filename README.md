@@ -24,5 +24,6 @@ A curated list of useful libraries and tools built around Cloudflare Durable Obj
 - [nested-fetch-experiments](https://github.com/janwilmake/nested-fetch-experiments) - Burst fetch requests through DO scaling
 - [fleet-pattern](https://github.com/acoyfellow/fleet-pattern) - Implements a scalable "fleet" pattern on top of Durable Objects.
 - [cloudflare-virtual-fs-do](https://github.com/janwilmake/cloudflare-virtual-fs-do) - A virtual filesystem backed by Durable Objects.
+- [world-volume](https://github.com/Yvsleyen00941/world-volume) - One volume slider shared live by everybody on earth: a single Durable Object with hibernating WebSockets and SQLite.
 
 Maintained by <a href="https://github.com/janwilmake">janwilmake</a> and <a href="https://github.com/riderx">riderx</a>
