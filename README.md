@@ -18,6 +18,7 @@ A curated list of useful libraries and tools built around Cloudflare Durable Obj
 - [fetch-each](https://github.com/janwilmake/fetch-each) - Cloudflare Fetching in parallel
 - [dodfetch](https://github.com/janwilmake/dodfetch) - Ditch Concurrency Limits - Distributed Fetch Through CloudFlare Durable Objects
 - [fetch-just-once](https://github.com/janwilmake/fetch-just-once) - Share Response Promises using Durable Objects
+- [herdlake](https://github.com/herdlake/herdlake) - Sync the SQLite storage of many Durable Objects (and D1 or Turso databases) into one DuckLake lake and query them all with one SQL statement.
 
 ## Experiments
 
